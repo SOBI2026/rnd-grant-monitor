@@ -1,36 +1,6 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "series": [
-  {
-   "key": "바이오접합체기술선도형플랫폼구축",
-   "name": "바이오접합체 기술선도형 플랫폼 구축 신규과제 공모",
-   "ministry": "과학기술정보통신부",
-   "agencies": [],
-   "domains": [
-    "디지털헬스",
-    "바이오"
-   ],
-   "rounds_per_year": 1,
-   "rounds": [
-    {
-     "start": "2025-10-24",
-     "end": "2025-11-24",
-     "items": [
-      {
-       "id": "ntis-1250189",
-       "title": "2026년도 바이오접합체 기술선도형 플랫폼 구축 신규과제 공모",
-       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1250189",
-       "open_date": "2025-10-24",
-       "close_date": "2025-11-24",
-       "notice_no": "",
-       "source": "NTIS"
-      }
-     ]
-    }
-   ],
-   "predictions": [],
-   "forecast_refs": []
-  },
   {
    "key": "AI네이티브첨단바이오자율실험실사업",
    "name": "AI-네이티브 첨단바이오 자율실험실사업 신규과제 공모",
@@ -1176,9 +1146,7 @@
    "key": "신약개발AIready학습과벤치마크데이터구축사업기획연구정책연구과제",
    "name": "「신약개발 AI-ready 학습과 벤치마크 데이터 구축사업 기획 연구」 정책연구과제 공고",
    "ministry": "과학기술정보통신부",
-   "agencies": [
-    "국가과학기술연구회"
-   ],
+   "agencies": [],
    "domains": [
     "디지털헬스",
     "제약"
@@ -1589,83 +1557,6 @@
        "title": "2026년 제2차 국가신약개발사업 신규지원 대상과제 통합공고_(2026)신약 임상개발",
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1268724",
        "source": "NTIS"
-      }
-     ]
-    }
-   ],
-   "forecast_refs": []
-  },
-  {
-   "key": "국립보건연구원연구용역과제입찰",
-   "name": "국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
-   "ministry": "다부처(국립보건연구원 연구용역과제·보건복지부)",
-   "agencies": [
-    "한국보건산업진흥원"
-   ],
-   "domains": [
-    "보건의료"
-   ],
-   "rounds_per_year": 2,
-   "rounds": [
-    {
-     "start": "2026-01-15",
-     "end": "2026-02-26",
-     "items": [
-      {
-       "id": "ntis-1253689",
-       "title": "2026년 국립보건연구원 신규 연구용역과제(학술) 입찰 통합 공고 안내",
-       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1253689",
-       "open_date": "2026-01-15",
-       "close_date": "2026-02-26",
-       "notice_no": "",
-       "source": "NTIS"
-      }
-     ]
-    },
-    {
-     "start": "2026-11-20",
-     "end": "2026-12-01",
-     "items": [
-      {
-       "id": "khidi-pban-9006",
-       "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
-       "url": "https://www.htdream.kr/",
-       "open_date": "2026-11-20",
-       "close_date": "2026-12-01",
-       "notice_no": "",
-       "source": "KHIDI"
-      }
-     ]
-    }
-   ],
-   "predictions": [
-    {
-     "start": "2027-01-15",
-     "end": "2027-02-26",
-     "confidence": "중",
-     "basis": [
-      "2026년 1월 공고 반복"
-     ],
-     "last_refs": [
-      {
-       "title": "2026년 국립보건연구원 신규 연구용역과제(학술) 입찰 통합 공고 안내",
-       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1253689",
-       "source": "NTIS"
-      }
-     ]
-    },
-    {
-     "start": "2027-11-20",
-     "end": "2027-12-01",
-     "confidence": "중",
-     "basis": [
-      "2026년 11월 공고 반복"
-     ],
-     "last_refs": [
-      {
-       "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
-       "url": "https://www.htdream.kr/",
-       "source": "KHIDI"
       }
      ]
     }
@@ -3374,6 +3265,83 @@
    "forecast_refs": []
   },
   {
+   "key": "국립보건연구원연구용역과제입찰",
+   "name": "국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
+   "ministry": "보건복지부",
+   "agencies": [
+    "한국보건산업진흥원"
+   ],
+   "domains": [
+    "보건의료"
+   ],
+   "rounds_per_year": 2,
+   "rounds": [
+    {
+     "start": "2026-01-15",
+     "end": "2026-02-26",
+     "items": [
+      {
+       "id": "ntis-1253689",
+       "title": "2026년 국립보건연구원 신규 연구용역과제(학술) 입찰 통합 공고 안내",
+       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1253689",
+       "open_date": "2026-01-15",
+       "close_date": "2026-02-26",
+       "notice_no": "",
+       "source": "NTIS"
+      }
+     ]
+    },
+    {
+     "start": "2026-11-20",
+     "end": "2026-12-01",
+     "items": [
+      {
+       "id": "ntis-1283612",
+       "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
+       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1283612",
+       "open_date": "2026-11-20",
+       "close_date": "2026-12-01",
+       "notice_no": "",
+       "source": "NTIS + KHIDI"
+      }
+     ]
+    }
+   ],
+   "predictions": [
+    {
+     "start": "2027-01-15",
+     "end": "2027-02-26",
+     "confidence": "중",
+     "basis": [
+      "2026년 1월 공고 반복"
+     ],
+     "last_refs": [
+      {
+       "title": "2026년 국립보건연구원 신규 연구용역과제(학술) 입찰 통합 공고 안내",
+       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1253689",
+       "source": "NTIS"
+      }
+     ]
+    },
+    {
+     "start": "2027-11-20",
+     "end": "2027-12-01",
+     "confidence": "중",
+     "basis": [
+      "2026년 11월 공고 반복"
+     ],
+     "last_refs": [
+      {
+       "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
+       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1283612",
+       "source": "NTIS + KHIDI"
+      }
+     ]
+    }
+   ],
+   "forecast_refs": []
+  },
+  {
    "key": "혁신성장피부건강기반기술개발사업",
    "name": "혁신성장 피부건강 기반기술 개발사업 신규지원 대상과제 공고",
    "ministry": "보건복지부",
@@ -4929,9 +4897,7 @@
    "key": "바이오헬스핵심인재글로벌브릿지연수프로그램연수생",
    "name": "「바이오헬스 핵심인재 글로벌 브릿지 연수 프로그램 (KHIDI-Stanford Biodesign) 연수생 모집 공고」 안내",
    "ministry": "보건복지부",
-   "agencies": [
-    "한국보건산업진흥원"
-   ],
+   "agencies": [],
    "domains": [
     "바이오"
    ],
@@ -4947,8 +4913,8 @@
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282393",
        "open_date": "2026-11-06",
        "close_date": "2026-11-25",
-       "notice_no": "한국보건산업진흥원 공고 제 2026-301호",
-       "source": "NTIS + KHIDIWEB + KHIDI"
+       "notice_no": "",
+       "source": "NTIS"
       }
      ]
     }
@@ -4965,7 +4931,7 @@
       {
        "title": "「바이오헬스 핵심인재 글로벌 브릿지 연수 프로그램 (KHIDI-Stanford Biodesign) 연수생 모집 공고」 안내",
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282393",
-       "source": "NTIS + KHIDIWEB + KHIDI"
+       "source": "NTIS"
       }
      ]
     }
@@ -5551,9 +5517,7 @@
    "key": "투융자연계기술개발사업딥테크챌린지프로젝트",
    "name": "투·융자 연계 기술개발사업 지원계획 공고(딥테크 챌린지 프로젝트",
    "ministry": "중소벤처기업부",
-   "agencies": [
-    "중소기업기술정보진흥원"
-   ],
+   "agencies": [],
    "domains": [
     "디지털헬스",
     "바이오",
@@ -5643,8 +5607,8 @@
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1278997",
        "open_date": "2026-09-23",
        "close_date": "2026-11-23",
-       "notice_no": "중소벤처기업부 공고 제2026-446호",
-       "source": "NTIS + IRIS"
+       "notice_no": "",
+       "source": "NTIS"
       },
       {
        "id": "ntis-1278996",
@@ -5652,8 +5616,8 @@
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1278996",
        "open_date": "2026-09-23",
        "close_date": "2026-11-23",
-       "notice_no": "중소벤처기업부 공고 제2026-446호",
-       "source": "NTIS + IRIS"
+       "notice_no": "",
+       "source": "NTIS"
       },
       {
        "id": "ntis-1278995",
@@ -5661,8 +5625,8 @@
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1278995",
        "open_date": "2026-09-23",
        "close_date": "2026-11-23",
-       "notice_no": "중소벤처기업부 공고 제2026-446호",
-       "source": "NTIS + IRIS"
+       "notice_no": "",
+       "source": "NTIS"
       },
       {
        "id": "ntis-1278994",
@@ -5670,8 +5634,8 @@
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1278994",
        "open_date": "2026-09-23",
        "close_date": "2026-11-23",
-       "notice_no": "중소벤처기업부 공고 제2026-446호",
-       "source": "NTIS + IRIS"
+       "notice_no": "",
+       "source": "NTIS"
       },
       {
        "id": "ntis-1263312",
@@ -5747,12 +5711,12 @@
       {
        "title": "2026년도 투·융자 연계 기술개발사업 지원계획 수정 공고(딥테크 챌린지 프로젝트_기술도전형)_(2026-DCP-40_생명/신약_딥테크 챌린지 프로젝트(DCP))",
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1278997",
-       "source": "NTIS + IRIS"
+       "source": "NTIS"
       },
       {
        "title": "2026년도 투·융자 연계 기술개발사업 지원계획 수정 공고(딥테크 챌린지 프로젝트_기술도전형)_(2026)(2026-DCP-39_생명/신약_딥테크 챌린지 프로젝트(DCP))",
        "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1278996",
-       "source": "NTIS + IRIS"
+       "source": "NTIS"
       }
      ]
     }
@@ -7171,7 +7135,7 @@
   },
   {
    "name": "국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
-   "ministry": "다부처(국립보건연구원 연구용역과제·보건복지부)",
+   "ministry": "보건복지부",
    "domains": [
     "보건의료"
    ],
@@ -7912,9 +7876,7 @@
     "바이오",
     "제약"
    ],
-   "agencies": [
-    "중소기업기술정보진흥원"
-   ],
+   "agencies": [],
    "start": "2027-03-04",
    "end": "2027-05-04",
    "confidence": "중",
@@ -8447,9 +8409,7 @@
     "바이오",
     "제약"
    ],
-   "agencies": [
-    "중소기업기술정보진흥원"
-   ],
+   "agencies": [],
    "start": "2027-04-23",
    "end": "2027-06-23",
    "confidence": "중",
@@ -9125,9 +9085,7 @@
     "바이오",
     "제약"
    ],
-   "agencies": [
-    "중소기업기술정보진흥원"
-   ],
+   "agencies": [],
    "start": "2027-08-28",
    "end": "2027-09-28",
    "confidence": "중",
@@ -9221,9 +9179,7 @@
     "바이오",
     "제약"
    ],
-   "agencies": [
-    "중소기업기술정보진흥원"
-   ],
+   "agencies": [],
    "start": "2027-09-23",
    "end": "2027-11-23",
    "confidence": "중",
@@ -9234,12 +9190,12 @@
     {
      "title": "2026년도 투·융자 연계 기술개발사업 지원계획 수정 공고(딥테크 챌린지 프로젝트_기술도전형)_(2026-DCP-40_생명/신약_딥테크 챌린지 프로젝트(DCP))",
      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1278997",
-     "source": "NTIS + IRIS"
+     "source": "NTIS"
     },
     {
      "title": "2026년도 투·융자 연계 기술개발사업 지원계획 수정 공고(딥테크 챌린지 프로젝트_기술도전형)_(2026)(2026-DCP-39_생명/신약_딥테크 챌린지 프로젝트(DCP))",
      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1278996",
-     "source": "NTIS + IRIS"
+     "source": "NTIS"
     }
    ]
   },
@@ -9433,9 +9389,7 @@
    "domains": [
     "바이오"
    ],
-   "agencies": [
-    "한국보건산업진흥원"
-   ],
+   "agencies": [],
    "start": "2027-11-06",
    "end": "2027-11-25",
    "confidence": "하",
@@ -9446,7 +9400,7 @@
     {
      "title": "「바이오헬스 핵심인재 글로벌 브릿지 연수 프로그램 (KHIDI-Stanford Biodesign) 연수생 모집 공고」 안내",
      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282393",
-     "source": "NTIS + KHIDIWEB + KHIDI"
+     "source": "NTIS"
     }
    ]
   },
@@ -9485,9 +9439,7 @@
     "디지털헬스",
     "제약"
    ],
-   "agencies": [
-    "국가과학기술연구회"
-   ],
+   "agencies": [],
    "start": "2027-11-13",
    "end": "2027-11-23",
    "confidence": "하",
@@ -9504,7 +9456,7 @@
   },
   {
    "name": "국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
-   "ministry": "다부처(국립보건연구원 연구용역과제·보건복지부)",
+   "ministry": "보건복지부",
    "domains": [
     "보건의료"
    ],
@@ -9520,8 +9472,8 @@
    "last_refs": [
     {
      "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
-     "url": "https://www.htdream.kr/",
-     "source": "KHIDI"
+     "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1283612",
+     "source": "NTIS + KHIDI"
     }
    ]
   }

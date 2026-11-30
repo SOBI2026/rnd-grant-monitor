@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-11-23T11:08:42+09:00",
+ "updated_at": "2026-11-30T12:08:47+09:00",
  "jobs": [
   {
    "job": "NTIS 통합공고",
    "ok": true,
-   "count": 35
+   "count": 39
   },
   {
    "job": "IRIS 사업공고",
    "ok": true,
-   "count": 14
+   "count": 20
   },
   {
    "job": "NTIS 과거공고(13개월)",
    "ok": true,
-   "count": 261
+   "count": 266
   },
   {
    "job": "IRIS 과거공고(관심부처)",
@@ -24,12 +24,12 @@
   {
    "job": "IRIS 사업예고",
    "ok": true,
-   "count": 259
+   "count": 261
   },
   {
    "job": "KHIDI 사업공고",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "job": "KHIDI 공지",
@@ -44,7 +44,7 @@
   {
    "job": "KHIDI 비R&D 사업공고",
    "ok": true,
-   "count": 34
+   "count": 31
   },
   {
    "job": "NIPA 사업공고",
@@ -54,44 +54,84 @@
   {
    "job": "보건복지부 공고",
    "ok": true,
-   "count": 72
+   "count": 75
   }
  ],
  "errors": [
   {
    "job": "IRIS 과거공고(관심부처)",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.iris.go.kr', port=443): Max retries exceeded with url: /contents/retrieveBsnsAncmBtinSituListView.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.iris.go.kr', port=443) at 0x790968567380>, 'Connection to www.iris.go.kr timed out. (connect timeout=30)'))"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.iris.go.kr', port=443): Max retries exceeded with url: /contents/retrieveBsnsAncmBtinSituListView.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.iris.go.kr', port=443) at 0x79faf982b500>, 'Connection to www.iris.go.kr timed out. (connect timeout=30)'))"
   }
  ],
  "counts": {
-  "notice": 28,
-  "notice_other": 146,
-  "history": 257,
+  "notice": 23,
+  "notice_other": 144,
+  "history": 262,
   "forecast": 45,
-  "signal": 18
+  "signal": 17
  },
  "new_today": [
-  "khidi-pban-9006",
-  "khidiweb-48953077",
-  "iris-prntc-620",
-  "iris-prntc-618",
-  "iris-prntc-607",
-  "iris-prntc-606",
-  "iris-prntc-597",
-  "iris-prntc-593",
-  "iris-prntc-589",
-  "iris-prntc-580",
-  "iris-prntc-578",
-  "iris-prntc-577",
-  "iris-prntc-550",
-  "iris-prntc-547",
-  "iris-prntc-544",
-  "iris-prntc-534",
-  "iris-prntc-401",
-  "iris-prntc-395",
-  "iris-prntc-391"
+  "ntis-1283612",
+  "mohw-1492643",
+  "mohw-1492642",
+  "iris-prntc-624",
+  "iris-prntc-623",
+  "iris-prntc-609",
+  "iris-prntc-599",
+  "iris-prntc-598",
+  "khidi-10909",
+  "khidi-10908",
+  "kmdf-4703"
  ],
  "merged_duplicates": [
+  {
+   "kept": "ntis-1284032",
+   "dropped": "ntis-1284031",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(국내트랙)) 신규과제 공모_(2027)(전문연구요원)세종과학펠"
+  },
+  {
+   "kept": "ntis-1284032",
+   "dropped": "ntis-1284030",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(국내트랙)) 신규과제 공모_(2027)(전문연구요원)세종과학펠"
+  },
+  {
+   "kept": "ntis-1284021",
+   "dropped": "ntis-1284029",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(핵심연구(한우물파기 기초연구)) 신규과제 공모_(2027)핵심연구(한우물파기 "
+  },
+  {
+   "kept": "ntis-1284021",
+   "dropped": "ntis-1284026",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(핵심연구(한우물파기 기초연구)) 신규과제 공모_(2027)핵심연구(한우물파기 "
+  },
+  {
+   "kept": "ntis-1284021",
+   "dropped": "ntis-1284024",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(핵심연구(한우물파기 기초연구)) 신규과제 공모_(2027)핵심연구(한우물파기 "
+  },
+  {
+   "kept": "ntis-1284021",
+   "dropped": "ntis-1284023",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(핵심연구(한우물파기 기초연구)) 신규과제 공모_(2027)핵심연구(한우물파기 "
+  },
+  {
+   "kept": "ntis-1284028",
+   "dropped": "ntis-1284027",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(신진연구(유형B)) 신규과제 공모_(2027)신진연구(유형B)"
+  },
+  {
+   "kept": "ntis-1284028",
+   "dropped": "ntis-1284025",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(신진연구(유형B)) 신규과제 공모_(2027)신진연구(유형B)"
+  },
   {
    "kept": "iris-024762",
    "dropped": "iris-024761",
@@ -112,9 +152,51 @@
   },
   {
    "kept": "iris-024762",
+   "dropped": "iris-024741",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모"
+  },
+  {
+   "kept": "iris-024762",
+   "dropped": "iris-024739",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모"
+  },
+  {
+   "kept": "iris-024762",
+   "dropped": "iris-024738",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모"
+  },
+  {
+   "kept": "iris-024762",
    "dropped": "iris-024760",
    "reason": "같은 공고번호",
    "title": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모"
+  },
+  {
+   "kept": "iris-024762",
+   "dropped": "iris-024759",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모"
+  },
+  {
+   "kept": "iris-024762",
+   "dropped": "iris-024758",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모"
+  },
+  {
+   "kept": "iris-024762",
+   "dropped": "iris-024743",
+   "reason": "같은 공고번호",
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모"
+  },
+  {
+   "kept": "mohw-1492640",
+   "dropped": "mohw-1492465",
+   "reason": "같은 제목·접수기간",
+   "title": "2027년도 영유아 사전예방적 건강관리(미숙아 지속관리 시범사업)사업 수행기관 공모 .."
   },
   {
    "kept": "khidiweb-48950142",
@@ -123,16 +205,10 @@
    "title": "[2026-727호] 2026년도 혁신형 제약기업 및 제약산업 발전 유공자 포상 공고"
   },
   {
-   "kept": "ntis-1282393",
-   "dropped": "khidiweb-48952446",
+   "kept": "ntis-1283612",
+   "dropped": "khidi-pban-9006",
    "reason": "출처 간 동일 공고",
-   "title": "바이오헬스 핵심인재 글로벌 브릿지 연수 프로그램(KHIDI-Stanford Biodesign) 연수생 모집 "
-  },
-  {
-   "kept": "ntis-1282393",
-   "dropped": "khidi-pban-8967",
-   "reason": "출처 간 동일 공고",
-   "title": "「바이오헬스 핵심인재 글로벌 브릿지 연수 프로그램 (KHIDI-Stanford Biodesign) 연수생 모"
+   "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고"
   },
   {
    "kept": "ntis-1279831",
@@ -141,29 +217,47 @@
    "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 공고 안내"
   },
   {
+   "kept": "ntis-1284238",
+   "dropped": "iris-024977",
+   "reason": "출처 간 동일 공고",
+   "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D)"
+  },
+  {
+   "kept": "ntis-1284136",
+   "dropped": "iris-024777",
+   "reason": "출처 간 동일 공고",
+   "title": "2027년도 리더연구 후속과제 공모"
+  },
+  {
    "kept": "ntis-1282796",
    "dropped": "iris-024657",
    "reason": "출처 간 동일 공고",
    "title": "2027년도 소재부품장비 양산성능평가지원사업 총괄주관연구개발기관 모집 공고"
   },
   {
-   "kept": "ntis-1282526,ntis-1282525,ntis-1282524",
-   "dropped": "iris-024677",
+   "kept": "ntis-1284032,ntis-1284028,ntis-1284021,ntis-1284020",
+   "dropped": "iris-024762",
    "reason": "출처 간 동일 공고",
-   "title": "2027년도 전문기술인 활용 재난재해 대응기술 현장화 지원사업 신규과제 공모"
+   "title": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모"
   },
   {
-   "kept": "ntis-1278998,ntis-1278997,ntis-1278996,ntis-1278995,ntis-1278994",
-   "dropped": "iris-019508",
+   "kept": "ntis-1284022",
+   "dropped": "iris-024740",
    "reason": "출처 간 동일 공고",
-   "title": "2026년도 투·융자 연계 기술개발사업 지원계획 수정 공고(딥테크 챌린지 프로젝트_기술도전형)"
+   "title": "2027년도 1차 개인기초연구(리더연구(유형B(Top-tier))) 신규과제 공모"
+  },
+  {
+   "kept": "ntis-1284079",
+   "dropped": "iris-024937",
+   "reason": "출처 간 동일 공고",
+   "title": "2027년 한-스페인 에너지국제공동연구사업신규지원대상 연구개발과제 공고"
   }
  ],
  "missing_required": {
-  "notice_no": 264,
-  "type": 212,
-  "open_date": 42,
-  "close_date": 22,
-  "agency": 213
+  "notice_no": 269,
+  "open_date": 43,
+  "close_date": 23,
+  "type": 216,
+  "agency": 218
  }
 }
